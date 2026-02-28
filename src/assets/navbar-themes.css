@@ -1,0 +1,458 @@
+/* 
+╔════════════════════════════════════════════════════════╗
+║  🎨 NAVBAR THEMES - COLECCIÓN COMPLETA                  ║
+║  Instrucciones:                                         ║
+║  1. Elige UN solo tema                                  ║
+║  2. DESCOMENTA ese bloque (quita /* y *\/)             ║
+║  3. COMENTA los demás bloques                          ║
+║  4. Guarda y recarga la página                          ║
+╚════════════════════════════════════════════════════════╝
+*/
+
+/* ============================================ */
+/* ✅ ESTILOS BASE DEL NAVBAR (NO TOCAR NUNCA)  */
+/* ============================================ */
+
+.navbar-custom {
+  background-color: var(--navbar-bg);
+  box-shadow: var(--navbar-shadow);
+  border-bottom: var(--navbar-border-bottom);
+  transition: all 0.3s ease;
+  /*position: relative;*/
+  backdrop-filter: var(--navbar-backdrop-filter, none);
+}
+
+.navbar-custom .navbar-brand {
+  font-weight: 700;
+  color: var(--navbar-brand) !important;
+  transition: all 0.3s ease;
+  font-size: 1.25rem;
+}
+
+.navbar-custom .nav-link {
+  font-weight: 500;
+  padding: 0.5rem 1.2rem !important;
+  margin: 0 0.2rem;
+  border-radius: 6px;
+  color: var(--navbar-link) !important;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.navbar-custom .nav-link:hover {
+  color: var(--navbar-link-hover) !important;
+  background-color: var(--navbar-link-hover-bg, rgba(0, 0, 0, 0.05));
+  transform: translateY(-2px);
+}
+
+.navbar-custom .nav-link.active {
+  background-color: var(--navbar-link-active-bg) !important;
+  color: var(--navbar-link-active-color, white) !important;
+}
+
+.navbar-custom .nav-link.active::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 3px;
+  background-color: var(--navbar-link-active-color, white);
+  border-radius: 3px;
+}
+
+/* ============================================ */
+/* 📂 CATEGORÍA A: FONDOS DE COLOR SÓLIDO       */
+/* ============================================ */
+
+/* 
+┌─────────────────────────────────────────────┐
+│ 🔵 A1: AZUL CORPORATIVO CLÁSICO             │
+│ Uso: Empresas, logística, corporativos      │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+  --navbar-bg: #0d6efd;
+  --navbar-brand: #ffffff;
+  --navbar-link: #e0e7ff;
+  --navbar-link-hover: #ffffff;
+  --navbar-link-hover-bg: rgba(255,255,255,0.1);
+  --navbar-link-active-bg: #ffffff;
+  --navbar-link-active-color: #0d6efd;
+  --navbar-shadow: 0 4px 20px rgba(13, 110, 253, 0.3);
+  --navbar-border-bottom: none;
+}
+*/
+
+/* 
+┌─────────────────────────────────────────────┐
+│ 🌑 A2: NEGRO ELEGANTE                       │
+│ Uso: Premium, lujo, fotografía              │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+  --navbar-bg: #0f0f0f;
+  --navbar-brand: #ffffff;
+  --navbar-link: #b0b0b0;
+  --navbar-link-hover: #ffffff;
+  --navbar-link-hover-bg: rgba(255,255,255,0.1);
+  --navbar-link-active-bg: #ffffff;
+  --navbar-link-active-color: #0f0f0f;
+  --navbar-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  --navbar-border-bottom: 1px solid #333;
+}
+*/
+
+/* 
+┌─────────────────────────────────────────────┐
+│ 🟣 A3: PÚRPURA TECH                         │
+│ Uso: Startups, tecnología, innovación       │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+  --navbar-bg: #6d28d9;
+  --navbar-brand: #ffffff;
+  --navbar-link: #e9d5ff;
+  --navbar-link-hover: #ffffff;
+  --navbar-link-hover-bg: rgba(255,255,255,0.15);
+  --navbar-link-active-bg: #ffffff;
+  --navbar-link-active-color: #6d28d9;
+  --navbar-shadow: 0 4px 20px rgba(109, 40, 217, 0.35);
+  --navbar-border-bottom: none;
+}
+*/
+
+/* 
+┌─────────────────────────────────────────────┐
+│ 🟢 A4: VERDE BOSQUE                         │
+│ Uso: Ecología, salud, sostenibilidad        │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+    --navbar-bg: #166534;
+    --navbar-brand: #ffffff;
+    --navbar-link: #dcfce7;
+    --navbar-link-hover: #ffffff;
+    --navbar-link-hover-bg: rgba(255,255,255,0.1);
+    --navbar-link-active-bg: #ffffff;
+    --navbar-link-active-color: #166534;
+    --navbar-shadow: 0 4px 20px rgba(22, 101, 52, 0.3);
+    --navbar-border-bottom: none;
+}
+*/
+
+/* ============================================ */
+/* 📂 CATEGORÍA B: FONDO CLARO + ACENTO COLOR  */
+/* ============================================ */
+
+/* 
+┌─────────────────────────────────────────────┐
+│ ⚪ B1: BLANCO MINIMALISTA (POR DEFECTO)     │
+│ Uso: Profesional, limpio, versátil          │
+│ ✅ ACTIVO POR DEFECTO                       │
+└─────────────────────────────────────────────┘
+
+.navbar-custom {
+  --navbar-bg: #ffffff;
+  --navbar-brand: #1e293b;
+  --navbar-link: #475569;
+  --navbar-link-hover: #2563eb;
+  --navbar-link-hover-bg: rgba(37, 99, 235, 0.08);
+  --navbar-link-active-bg: #2563eb;
+  --navbar-link-active-color: #ffffff;
+  --navbar-shadow: 0 2px 15px rgba(0, 0, 0, 0.08);
+  --navbar-border-bottom: 3px solid #2563eb;
+}
+*/
+/*
+┌─────────────────────────────────────────────┐
+│ 🌫️ B2: GRIS SUAVE                          │
+│ Uso: Corporativo moderno, SaaS              │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+    --navbar-bg: #f8fafc;
+    --navbar-brand: #1e293b;
+    --navbar-link: #64748b;
+    --navbar-link-hover: #0f172a;
+    --navbar-link-hover-bg: rgba(15, 23, 42, 0.05);
+    --navbar-link-active-bg: #0f172a;
+    --navbar-link-active-color: #ffffff;
+    --navbar-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  --navbar-border-bottom: 3px solid #0f172a;
+  }
+  */
+  
+/* 
+┌─────────────────────────────────────────────┐
+│ 🍦 B3: CREMA CÁLIDO                         │
+│ Uso: Restaurantes, boutiques, lifestyle     │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+  --navbar-bg: #fef9f3;
+  --navbar-brand: #78350f;
+  --navbar-link: #92400e;
+  --navbar-link-hover: #c2410c;
+  --navbar-link-hover-bg: rgba(194, 65, 12, 0.08);
+  --navbar-link-active-bg: #c2410c;
+  --navbar-link-active-color: #ffffff;
+  --navbar-shadow: 0 2px 15px rgba(120, 53, 15, 0.1);
+  --navbar-border-bottom: 3px solid #c2410c;
+}
+*/
+
+/* 
+┌─────────────────────────────────────────────┐
+│ 🌊 B4: AZUL HIELO                           │
+│ Uso: Finanzas, consultoría, legal           │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+  --navbar-bg: #f0f9ff;
+  --navbar-brand: #0c4a6e;
+  --navbar-link: #0369a1;
+  --navbar-link-hover: #075985;
+  --navbar-link-hover-bg: rgba(7, 89, 133, 0.08);
+  --navbar-link-active-bg: #075985;
+  --navbar-link-active-color: #ffffff;
+  --navbar-shadow: 0 2px 15px rgba(12, 74, 110, 0.1);
+  --navbar-border-bottom: 3px solid #075985;
+}
+*/
+
+/* ============================================ */
+/* 📂 CATEGORÍA C: ESTILOS MODERNOS            */
+/* ============================================ */
+
+/* 
+┌─────────────────────────────────────────────┐
+│ 🌈 C1: GRADIENTE VIBRANTE                   │
+│ Uso: Creativos, agencias, portfolios        │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+    
+--color-start: #5a67d8;
+--color-end: #6b46c1;
+--navbar-brand: #ffffff;
+--navbar-link: #ffffff;
+--navbar-link-hover: #ffffff;
+--navbar-link-hover-bg: rgba(255, 255, 255, 0.2);
+    --navbar-link-active-bg: #ffffff;
+    --navbar-link-active-color: #553c9a;
+    --navbar-shadow: 0 4px 20px rgba(91, 33, 182, 0.3);
+    
+    
+    background: linear-gradient(135deg, var(--color-start) 0%, var(--color-end) 100%);
+    box-shadow: var(--navbar-shadow);
+    border-bottom: none;
+}
+*/
+
+/* 
+┌─────────────────────────────────────────────┐
+│ 🪟 C2: GLASSMORPHISM (Efecto vidrio)        │
+│ Uso: Moderno, tech, sobre imágenes          │
+│ 💡 Requiere fondo con imagen/color debajo   │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+  --navbar-bg: rgba(15, 23, 42, 0.85);  
+  --navbar-brand: #ffffff;                
+  --navbar-link: #e2e8f0;                
+  --navbar-link-hover: #ffffff;           
+  --navbar-link-hover-bg: rgba(255, 255, 255, 0.15); 
+  --navbar-link-active-bg: #3b82f6;       
+  --navbar-link-active-color: #ffffff;     
+  --navbar-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --navbar-border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  background: var(--navbar-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: var(--navbar-shadow);
+  border-bottom: var(--navbar-border-bottom);
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+.navbar-custom {
+  background-image: url('https://images.unsplash.com/photo-1557683316-973673baf926?w=1200'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* 
+┌─────────────────────────────────────────────┐
+│ 🌙 C3: DARK MODE MODERNO                    │
+│ Uso: Tech, gaming, aplicaciones             │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+  --navbar-bg: #1e1e2e;
+  --navbar-brand: #f5f5f5;
+  --navbar-link: #a0a0b0;
+  --navbar-link-hover: #7aa2f7;
+  --navbar-link-hover-bg: rgba(122, 162, 247, 0.15);
+  --navbar-link-active-bg: #7aa2f7;
+  --navbar-link-active-color: #1e1e2e;
+  --navbar-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  --navbar-border-bottom: 2px solid #7aa2f7;
+}
+*/
+
+/* 
+┌─────────────────────────────────────────────┐
+│ 🔥 C4: GRADIENTE CÁLIDO                     │
+│ Uso: Comida, fitness, energía               │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+  --gradient-start: #f093fb;
+  --gradient-end: #f5576c;
+  --navbar-brand: #ffffff;            
+  --navbar-link: #fff0f3;              
+  --navbar-link-hover: #ffffff;        
+  --navbar-link-hover-bg: rgba(255, 255, 255, 0.25); 
+  --navbar-link-active-bg: #ffffff;
+  --navbar-link-active-color: #d53f5e;  
+  --navbar-shadow: 0 8px 25px rgba(245, 87, 108, 0.5);
+  background: linear-gradient(135deg, var(--gradient-start) 0%, var(--gradient-end) 100%);
+  box-shadow: var(--navbar-shadow);
+  border-bottom: none;
+  font-weight: 500;
+}
+*/
+
+/* ============================================ */
+/* 📂 CATEGORÍA D: MINIMALISTA / SIN FONDO     */
+/* ============================================ */
+
+/* 
+┌─────────────────────────────────────────────┐
+│ 👻 D1: TRANSPARENTE TOTAL                   │
+│ Uso: Hero con imagen, landing pages         │
+│ 💡 Asegura contraste con el fondo           │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+  --navbar-bg: transparent;
+  --navbar-brand: #ffffff;
+  --navbar-link: #ffffff;
+  --navbar-link-hover: #f8f9fa;
+  --navbar-link-hover-bg: rgba(255,255,255,0.15);
+  --navbar-link-active-bg: #ffffff;
+  --navbar-link-active-color: #1e293b;
+  --navbar-shadow: none;
+  --navbar-border-bottom: none;
+}
+.navbar-custom {
+  background-image: url('https://img.freepik.com/free-vector/beam-lights-bursting-out-technology_1017-26817.jpg?semt=ais_user_personalization&w=740&q=80'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+*/
+/* 
+┌─────────────────────────────────────────────┐
+│ 📏 D2: SOLO BORDE INFERIOR                  │
+│ Uso: Minimalista, limpio, editorial         │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+  --navbar-bg: #ffffff;
+  --navbar-brand: #1e293b;
+  --navbar-link: #475569;
+  --navbar-link-hover: #2563eb;
+  --navbar-link-hover-bg: transparent;
+  --navbar-link-active-bg: transparent;
+  --navbar-link-active-color: #2563eb;
+  --navbar-shadow: none;
+  --navbar-border-bottom: 2px solid #2563eb;
+}
+*/
+
+/* 
+┌─────────────────────────────────────────────┐
+│ ⭕ D3: SOLO TEXTO (SIN FONDO NI BORDE)      │
+│ Uso: Ultra minimalista, portfolios          │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+  --navbar-bg: transparent;
+  --navbar-brand: #1e293b;
+  --navbar-link: #475569;
+  --navbar-link-hover: #2563eb;
+  --navbar-link-hover-bg: transparent;
+  --navbar-link-active-bg: transparent;
+  --navbar-link-active-color: #2563eb;
+  --navbar-shadow: none;
+  --navbar-border-bottom: none;
+}
+*/
+
+/* 
+┌─────────────────────────────────────────────┐
+│ 🎯 D4: PILLS FLOTANTES                      │
+│ Uso: Moderno, apps, dashboards              │
+└─────────────────────────────────────────────┘
+*/
+/*
+.navbar-custom {
+  --navbar-bg: transparent;
+  --navbar-brand: #1e293b;
+  --navbar-link: #475569;
+  --navbar-link-hover: #ffffff;
+  --navbar-link-hover-bg: #2563eb;
+  --navbar-link-active-bg: #2563eb;
+  --navbar-link-active-color: #ffffff;
+  --navbar-shadow: none;
+  --navbar-border-bottom: none;
+}
+.navbar-custom .nav-link {
+  border-radius: 50px;
+  padding: 0.5rem 1.5rem !important;
+}
+*/
+
+/* ============================================ */
+/* 🎨 TEMA ACTUAL (SIN COMENTAR = ACTIVO)      */
+/* ============================================ */
+/* 
+   Para cambiar de tema:
+   1. Copia el bloque .navbar-custom del tema deseado
+   2. Reemplaza el bloque que está SIN comentar abajo
+   3. Guarda y recarga la página
+*/
+/**//**//*/*//**//**//**//**//**//**//**//*//*//**//*
+/*
+┌─────────────────────────────────────────────┐
+│ Colores de Fallout 3                        │
+└─────────────────────────────────────────────┘
+*/
+.navbar-custom {
+  --navbar-bg: #2A2A2A; /* Gris wasteland oscuro, más sucio que FO4 */
+  --navbar-brand: #2b6942; /* Verde Pip-Boy FO3 (más apagado) */
+  --navbar-link: #D8D5D0; /* Gris claro polvoriento */
+  --navbar-link-hover: #FFFFFF; /* Blanco nuclear en hover */
+  --navbar-link-hover-bg: rgba(61, 107, 79, 0.25); /* Verde tenue FO3 */
+  --navbar-link-active-bg: #2b6942; /* Naranja Capital Wasteland */
+  --navbar-link-active-color: #FFFFFF; /* Blanco sobre naranja */
+  --navbar-shadow: 0 4px 20px rgba(193, 74, 0, 0.35); /* Sombra atómica */
+  --navbar-border-bottom: 1px solid rgba(61, 107, 79, 0.25); /* Borde Pip-Boy sutil */
+}
